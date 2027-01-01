@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 306" width="1080" height="306" role="img" aria-labelledby="title desc">
+<title id="title">Galaxy A35 in a JioDive headset</title>
+<desc id="desc">Phone surface temperature rose 4.4 degrees Celsius at 60 hertz and 6.0 degrees at 120 hertz over separate 20-minute tests.</desc>
+<rect width="1080" height="306" rx="18" fill="#151619"/>
+<g fill="#f7f4ea" font-family="DejaVu Sans, sans-serif">
+<text x="42" y="52" font-weight="bold" letter-spacing="2" font-size="23" fill="#ffb500">T-8-VR   /   PHONE SURFACE TEMPERATURE</text>
+<text x="1036" y="52" text-anchor="end" font-size="21">20 min per run</text>
+<g transform="translate(42,89)">
+<text font-size="35" y="41" font-weight="bold">60 Hz</text><rect x="181" y="9" width="540" height="27" fill="#383b42"/><rect x="181" y="9" width="396" height="27" fill="#f7f4ea"/>
+<text x="181" y="69" font-size="23">32.4 → 36.8 °C</text><text x="994" text-anchor="end" font-weight="bold" font-size="48" y="45" fill="#f7f4ea">+4.4 °C</text></g>
+<g transform="translate(42,189)">
+<text font-size="35" y="41" font-weight="bold">120 Hz</text><rect x="181" y="9" width="540" height="27" fill="#383b42"/><rect x="181" y="9" width="540" height="27" fill="#ffb500"/>
+<text x="181" y="69" font-size="23">33.5 → 39.5 °C</text><text x="994" text-anchor="end" font-weight="bold" font-size="48" y="45" fill="#ffb500">+6.0 °C</text></g></g></svg>
